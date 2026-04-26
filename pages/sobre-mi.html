@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mí — Amparo Arastell</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <style>
+    .sobre-mi-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Cita destacada */
+    .autora-cita {
+      font-family: var(--fuente-titulo);
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-style: italic;
+      color: var(--dorado-suave);
+      line-height: 1.4;
+      max-width: 700px;
+      margin: 0 auto 5rem;
+      text-align: center;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .autora-cita::before {
+      content: '\201C';
+      font-size: 6rem;
+      color: var(--dorado);
+      opacity: 0.15;
+      position: absolute;
+      top: -2rem;
+      left: 0;
+      line-height: 1;
+      font-family: var(--fuente-titulo);
+    }
+
+    .autora-contacto {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(184,149,90,0.15);
+    }
+
+    .autora-contacto-label {
+      font-family: var(--fuente-ui);
+      font-size: 0.6rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--dorado);
+      margin-bottom: 0.75rem;
+    }
+
+    .autora-contacto a {
+      font-family: var(--fuente-cuerpo);
+      font-size: 1.1rem;
+      color: var(--crema-suave);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(184,149,90,0.3);
+      transition: border-color var(--transicion), color var(--transicion);
+    }
+
+    .autora-contacto a:hover {
+      color: var(--dorado);
+      border-color: var(--dorado);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ░░ FONDO ░░ -->
+  <canvas id="crime-canvas"></canvas>
+
+  <!-- ░░ NAVEGACIÓN ░░ -->
+  <nav>
+    <a href="index.html" class="nav-logo">Amparo <span>Arastell</span></a>
+    
+    <input type="checkbox" id="nav-check" class="nav-check" />
+    <label for="nav-check" class="nav-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../index.html#novelas">Novelas</a></li>
+      <li><a href="sobre-mi.html">Sobre autora</a></li>
+    </ul>
+  </nav>
+
+  <!-- ░░ CONTENIDO ░░ -->
+  <div class="sobre-mi-wrapper page-wrapper">
+
+    <!-- Cabecera de sección -->
+    <section style="padding-bottom: 0; padding-top: 8rem;">
+      <div class="section-label">La autora</div>
+      <h1 class="section-titulo" id="autora-nombre">Amparo Arastell</h1>
+      <p style="font-family:var(--fuente-cuerpo); font-style:italic; color:var(--gris-claro); font-size:1.15rem;" id="autora-tagline"></p>
+    </section>
+
+    <!-- Grid foto + bio -->
+    <div class="autora-hero">
+
+      <!-- FOTO -->
+      <div class="autora-foto-wrapper" id="autora-foto">
+        <div class="autora-foto-placeholder">👤</div>
+      </div>
+
+      <!-- TEXTO BIO -->
+      <div>
+        <div class="autora-bio-texto" id="autora-bio">
+          Cargando biografía…
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="autora-redes" id="autora-redes"></div>
+
+        <!-- Contacto -->
+        <div class="autora-contacto">
+          <p class="autora-contacto-label">Contacto profesional</p>
+          <a href="mailto:" id="autora-email">—</a>
+        </div>
+      </div>
+
+    </div><!-- /autora-hero -->
+
+    <!-- Cita inspiracional -->
+    <p class="autora-cita">
+      Escribo para que el lector no pueda dormir sin saber la verdad.
+      Y para que, cuando la descubra, desee no haberla conocido.
+    </p>
+
+  </div>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <p>© <span id="anio-footer"></span> <span>Amparo Arastell</span> · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ░░ SCRIPTS ░░ -->
+  <script src="../js/huellas.js"></script>
+  <script src="../js/datos.js"></script>
+  <script>
+    document.getElementById('anio-footer').textContent = new Date().getFullYear();
+    MysteryWeb.renderSobreMi().catch(console.error);
+  </script>
+
+</body>
+</html>

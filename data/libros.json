@@ -1,0 +1,44 @@
+[
+  {
+    "id": "el-legado-de-las-campanas",
+    "titulo": "El legado de las campanas",
+    "año": 2021,
+    "genero": "Novela de misterio",
+    "portada": "img/libro1.png",
+    "color_acento": "#1a3a4a",
+    "sinopsis_corta": "Un paquete con un misterioso reloj, una serie de notas y un misterio envolverán a Lían Santa. Porque nada es lo que parece y nadie es quien dice ser.",
+    "sinopsis_completa": "Lían Santa jamás pensó que la llegada de un paquete junto con unas notas le iban a cambiar radicalmente la vida. Acostumbrada a una vida tranquila y a jugar partidas de ajedrez con Salvador, su vecino, de repente se verá envuelta en una trama de misterio y acción en la que nada ni nadie parece ser quien es. La desaparición de unos cuadros, el sonido de unas campanas y desentrañar qué se oculta detrás de aquellas notas, harán que los protagonistas se enfrenten a una vertiginosa carrera por descubrir el significado de un entramado en lo que parece ser una clara amenaza para todos y cada uno de ellos.",
+    "youtube_id": "",
+    "premios": [],
+    "paginas": 216,
+    "editorial": "Samaruc"
+  },
+  {
+    "id": "el-secreto-de-amanda-soler",
+    "titulo": "El secreto de Amanda Soler",
+    "año": 2023,
+    "genero": "Novela de misterio",
+    "portada": "img/libro2.png",
+    "color_acento": "#8B0000",
+    "sinopsis_corta": "Un secreto de Amanda desata asesinatos ligados a los Galán; amigos e inspector buscan al culpable, oculto muy cerca, entre misterio y venganza.",
+    "sinopsis_completa": "Un susurro al oído de Amanda Soler pondrá al descubierto su secreto mejor guardado. La familia Galán, dueña de Viñedos Trasiego, se verá envuelta en una serie de asesinatos, acontecidos a lo largo de los años y relacionados con aquel secreto. Belinda Blat, licenciada en enología y su hermana Salma, no podrán evitar verse implicadas e intentarán, junto con Dani y Saúl, llegar al fondo del misterio, mientras el inspector Torres, al cargo de la investigación, se esforzará por descubrir al culpable, que parece ser, se ha mantenido siempre muy cerca de la familia Galán. Una novela llena de misterio, intriga, amor y venganza que no te dejará indiferente.",
+    "youtube_id": "",
+    "premios": [],
+    "paginas": 316,
+    "editorial": "Samaruc"
+  },
+  {
+    "id": "el-enigma-del-pasado",
+    "titulo": "El enigma del pasado",
+    "año": 2025,
+    "genero": "Novela de misterio",
+    "portada": "img/libro3.png",
+    "color_acento": "#3d2b1f",
+    "sinopsis_corta": "Valeria halla un objeto que desata un misterio ligado a Los Silos de Burjassot; con aliados, enfrentará una organización secreta y gran peligro.",
+    "sinopsis_completa": "Valeria, una estudiante de farmacia, vive con su abuela Adela tras el fallecimiento de sus padres. Una mañana de camino a la universidad encuentra, tras el derrumbe de un muro, un objeto que cambiará por completo su vida. Con la ayuda de Marcos, un compañero de clase, y de Aitor, un estudiante de paleografía, intentarán descubrir qué se esconde detrás de aquel hallazgo. Una organización secreta, unos ojos que todo lo ven y una ambición desmedida pondrán en peligro sus vidas mientras intentan resolver el misterio. Descubre qué se esconde tras el emblemático monumento de Los Silos de Burjassot y adéntrate en una historia que hará que te replantees qué pasó realmente hace 500 años.",
+    "youtube_id": "",
+    "premios": [],
+    "paginas": 352,
+    "editorial": "Samaruc"
+  }
+]

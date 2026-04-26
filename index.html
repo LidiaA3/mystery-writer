@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amparo Arastell — Escritora de Novela Negra</title>
+  <meta name="description" content="Página oficial de Amparo Arastell, autora de novela negra y suspense." />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- ░░ FONDO: Canvas de huellas ░░ -->
+  <canvas id="crime-canvas"></canvas>
+
+  <!-- ░░ NAVEGACIÓN ░░ -->
+  <nav>
+    <a href="index.html" class="nav-logo">Amparo <span>Arastell</span></a>
+    
+    <input type="checkbox" id="nav-check" class="nav-check" />
+    <label for="nav-check" class="nav-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="#novelas">Novelas</a></li>
+      <li><a href="pages/sobre-mi.html">Sobre autora</a></li>
+    </ul>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <header class="hero" id="app">
+    <p class="hero-pretitle">Escritora · Novela Negra · Suspense</p>
+    <h1 class="hero-nombre" id="hero-nombre">Amparo<br><em>Arastell</em>
+    </h1>
+    <div class="hero-separador"></div>
+    <p class="hero-tagline" id="hero-tagline">Donde cada sombra esconde una verdad</p>
+  </header>
+
+  <!-- ░░ NOVELAS ░░ -->
+  <section id="novelas">
+    <div class="section-label">Obra publicada</div>
+    <h2 class="section-titulo">Las Novelas</h2>
+
+    <div class="libros-grid" id="libros-grid">
+      <!-- Los libros se inyectan desde JS + JSON -->
+      <div style="color:var(--gris-claro); font-family:var(--fuente-ui); font-size:0.8rem; letter-spacing:0.2em;">
+        Cargando...
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ LLAMADA A SOBRE MÍ ░░ -->
+  <section style="text-align:center; padding-top:0; padding-bottom:8rem;">
+    <div class="divisor"><span class="divisor-icono">◆</span></div>
+    <p style="font-family:var(--fuente-cuerpo); font-style:italic; color:var(--gris-claro); font-size:1.1rem; margin-bottom:2rem;">
+      ¿Quieres conocer a la autora detrás de las tramas?
+    </p>
+    <a href="pages/sobre-mi.html" class="btn">Conocer a Amparo →</a>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <p>© <span id="anio-footer"></span> <span>Amparo Arastell</span> · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ░░ SCRIPTS ░░ -->
+  <script src="js/huellas.js"></script>
+  <script src="js/datos.js"></script>
+  <script>
+    document.getElementById('anio-footer').textContent = new Date().getFullYear();
+    MysteryWeb.renderHome().catch(console.error);
+  </script>
+
+</body>
+</html>

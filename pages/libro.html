@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cargando — Amparo Arastell</title>
+  <link rel="stylesheet" href="../css/estilos.css" />
+  <style>
+    /* Acento dinámico del libro (se sobreescribe desde JS) */
+    :root { --color-acento-libro: #8B0000; }
+
+    .libro-hero-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Barra lateral con color de acento del libro */
+    .libro-info::before {
+      content: '';
+      display: block;
+      width: 3px;
+      height: 60px;
+      background: var(--color-acento-libro, var(--dorado));
+      margin-bottom: 1rem;
+      opacity: 0.7;
+    }
+
+    .video-section {
+      position: relative;
+      z-index: 1;
+      padding: 0 6rem 6rem;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 900px) {
+      .video-section { padding: 0 1.5rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ░░ FONDO ░░ -->
+  <canvas id="crime-canvas"></canvas>
+
+  <!-- ░░ NAVEGACIÓN ░░ -->
+  <nav>
+    <a href="index.html" class="nav-logo">Amparo <span>Arastell</span></a>
+    
+    <input type="checkbox" id="nav-check" class="nav-check" />
+    <label for="nav-check" class="nav-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="../index.html">Inicio</a></li>
+      <li><a href="../index.html#novelas">Novelas</a></li>
+      <li><a href="sobre-mi.html">Sobre autora</a></li>
+    </ul>
+  </nav>
+
+  <!-- ░░ HERO DEL LIBRO ░░ -->
+  <div class="libro-hero-wrapper page-wrapper">
+    <div class="libro-hero">
+
+      <!-- INFO -->
+      <div class="libro-info">
+        <div class="libro-info-genero" id="libro-genero">Género</div>
+        <h1 class="libro-info-titulo" id="libro-titulo">Cargando título…</h1>
+        <div class="libro-info-anio" id="libro-anio">Año · Editorial</div>
+      </div>
+
+      <!-- PORTADA -->
+      <div id="libro-portada" class="libro-portada">
+        <!-- Inyectado por JS -->
+        <div class="libro-portada-grande">
+          <div class="libro-portada-grande-placeholder">📖</div>
+        </div>
+      </div>
+
+      <!-- INFO COMPLETE -->
+      <div class="libro-info-complete">
+        <p class="libro-sinopsis" id="libro-sinopsis">
+          Cargando sinopsis…
+        </p>
+
+        <!-- Datos numéricos -->
+        <div class="libro-datos">
+          <div class="libro-dato">
+            <span class="libro-dato-valor" id="libro-paginas">—</span>
+            <span class="libro-dato-label">Páginas</span>
+          </div>
+          <div class="libro-dato">
+            <span class="libro-dato-valor" id="libro-editorial">—</span>
+            <span class="libro-dato-label">Editorial</span>
+          </div>
+        </div>
+
+        <!-- Premios (si los tiene) -->
+        <!--div id="libro-premios"></div-->
+      </div>
+
+    </div><!-- /libro-hero -->
+
+    <!-- ░░ VÍDEO ░░ -->
+    <div class="video-section">
+      <p class="video-label">Tráiler / Presentación</p>
+      <div class="video-wrapper">
+        <iframe
+          id="video-iframe"
+          src=""
+          title="Vídeo del libro"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+  </div><!-- /libro-hero-wrapper -->
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <p>© <span id="anio-footer"></span> <span>Amparo Arastell</span> · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- ░░ SCRIPTS ░░ -->
+  <script src="../js/huellas.js"></script>
+  <script src="../js/datos.js"></script>
+  <script>
+    document.getElementById('anio-footer').textContent = new Date().getFullYear();
+    MysteryWeb.renderLibro().catch(console.error);
+  </script>
+
+</body>
+</html>

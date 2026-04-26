@@ -1,0 +1,13 @@
+{
+  "nombre": "Amparo Arastell",
+  "tagline": "Donde cada sombra esconde una verdad",
+  "foto": "img/autora.png",
+  "bio_corta": "Escritora de novela negra y suspense con más de media década tejiendo tramas que atrapan al lector desde la primera página.",
+  "bio_larga": "Nació en Godella (València) el 1 de septiembre de 1969. Se trasladó con apenas cinco años a Burjassot, donde actualmente tiene su residencia. Siempre fue una niña tímida a la que le gustaba la lectura y le apasionaba la poesía. Se graduó en Técnico Administrativo, sin dejar de lado su pasión por los libros. Trabaja en el sector del comercio desde hace treinta años. En febrero del 2021 salió a la venta su primera novela <i>El Legado de las Campanas</i>, y en marzo de 2023 publicó <i>El secreto de Amanda Soler</i>. En 2025 sacó su tercera novela, <i>El enigma del pasado</i>.",
+  "redes": {
+    "twitter": "https://twitter.com/",
+    "instagram": "https://instagram.com/",
+    "goodreads": "https://goodreads.com/"
+  },
+  "email_contacto": "mail@mail.com"
+}
