@@ -16,7 +16,7 @@ mystery-writer/
 │   └── libros.json         ← Array con los 3 libros
 ├── pages/
 │   ├── libro.html          ← Plantilla para cualquier libro (usa ?id=slug)
-│   └── sobre-mi.html       ← Página de biografía
+│   └── autora.html       ← Página de biografía
 └── img/
     ├── autora.png          ← Foto de la autora
     ├── libro1.png          ← Portada de "El legado de las campanas"
