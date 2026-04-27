@@ -15,7 +15,7 @@
   const COLORS = {
     huella:   'rgba(184, 149, 90, 0.18)',
     huellaFX: 'rgba(184, 149, 90, 0.08)',
-    rojo:     'rgba(139, 26, 26, 0.12)',
+    rojo:     'rgba(139, 26, 26, 0.15)',
   };
 
   // ── Ajustar canvas al viewport ─────────────────────
@@ -130,7 +130,7 @@
   // ── Dibujar círculo de cinta policial (chalk circle) ──
   function drawChalkCircle(x, y, r) {
     ctx.save();
-    ctx.strokeStyle = 'rgba(184, 149, 90, 0.07)';
+    ctx.strokeStyle = 'rgba(184, 149, 90, 0.15)';
     ctx.lineWidth = 2;
     ctx.setLineDash([8, 6]);
     ctx.beginPath();
@@ -183,7 +183,7 @@
     markers.forEach(({ x, y, n }) => {
       ctx.save();
       // Cuadradito amarillo de evidencia
-      ctx.fillStyle = 'rgba(184, 149, 90, 0.12)';
+      ctx.fillStyle = 'rgba(184, 149, 90, 0.1)';
       ctx.fillRect(x - 10, y - 10, 20, 20);
       ctx.strokeStyle = 'rgba(184, 149, 90, 0.2)';
       ctx.lineWidth = 1;

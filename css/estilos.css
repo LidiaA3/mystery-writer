@@ -10,7 +10,7 @@
   --carbon:      #111116;
   --gris-oscuro: #1c1c22;
   --gris-medio:  #2e2e38;
-  --gris-claro:  #6b6b7e;
+  --gris-claro:  #9C9CAB;
   --crema:       #e8e0d0;
   --crema-suave: #f0ead8;
   --dorado:      #b8955a;
@@ -30,13 +30,13 @@
 /* ── Reset ── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; font-size: 16px; }
+html { scroll-behavior: smooth; font-size: 18px; }
 
 body {
   background-color: var(--negro);
   color: var(--crema);
   font-family: var(--fuente-cuerpo);
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   line-height: 1.75;
   min-height: 100vh;
   overflow-x: hidden;
@@ -88,7 +88,7 @@ body::after {
   inset: 0;
   z-index: 0;
   pointer-events: none;
-  opacity: 0.55;
+  opacity: 0.5;
 }
 
 /* ── Contenido sobre el fondo ── */
@@ -175,7 +175,7 @@ nav {
 
 .nav-links a {
   font-family: var(--fuente-ui);
-  font-size: 0.7rem;
+  font-size: .7rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: var(--gris-claro);
@@ -362,7 +362,7 @@ nav {
 
 .hero-pretitle {
   font-family: var(--fuente-ui);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   letter-spacing: 0.4em;
   text-transform: uppercase;
   color: var(--dorado);
@@ -425,7 +425,7 @@ section {
 
 .section-label {
   font-family: var(--fuente-ui);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.4em;
   text-transform: uppercase;
   color: var(--dorado);
@@ -531,7 +531,7 @@ section {
 
 .libro-overlay-texto {
   font-family: var(--fuente-ui);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
   color: var(--dorado);
@@ -544,7 +544,7 @@ section {
 
 .libro-anio {
   font-family: var(--fuente-ui);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.3em;
   color: var(--gris-claro);
   margin-bottom: 0.4rem;
@@ -552,7 +552,7 @@ section {
 
 .libro-titulo {
   font-family: var(--fuente-titulo);
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: 700;
   color: var(--blanco);
   line-height: 1.2;
@@ -560,11 +560,9 @@ section {
 }
 
 .libro-sinopsis-corta {
-  font-size: 0.875rem;
+  font-size: 1.1rem;
   color: var(--gris-claro);
   line-height: 1.6;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -618,7 +616,7 @@ section {
 
 .libro-info-genero {
   font-family: var(--fuente-ui);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   letter-spacing: 0.4em;
   text-transform: uppercase;
   color: var(--dorado);
@@ -642,7 +640,7 @@ section {
 
 .libro-info-anio {
   font-family: var(--fuente-ui);
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   color: var(--gris-claro);
   letter-spacing: 0.3em;
 }
@@ -675,7 +673,7 @@ section {
 
 .libro-dato-label {
   font-family: var(--fuente-ui);
-  font-size: 0.55rem;
+  font-size: 0.65rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
   color: var(--gris-claro);
@@ -709,7 +707,7 @@ section {
   overflow: hidden;
   background: var(--negro);
   border: 1px solid rgba(184,149,90,0.15);
-  margin-top: 4rem;
+  margin-top: 2rem;
   max-width: 1100px;
   margin-left: auto;
   margin-right: auto;
@@ -725,12 +723,11 @@ section {
 
 .video-label {
   font-family: var(--fuente-ui);
-  font-size: 0.6rem;
+  font-size: 0.8rem;
   letter-spacing: 0.4em;
   text-transform: uppercase;
   color: var(--dorado);
   text-align: center;
-  margin-bottom: 1rem;
 }
 
 /* ════════════════════════════════════════════════
