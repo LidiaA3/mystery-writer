@@ -163,7 +163,7 @@ async function renderSobreMi() {
     el('autora-email').href = `mailto:${autor.email_contacto}`;
   }
 
-  document.title = `Sobre mí — ${autor.nombre}`;
+  document.title = `Sobre la autora — ${autor.nombre}`;
 }
 
 // ── Exportar ───────────────────────────────────────
